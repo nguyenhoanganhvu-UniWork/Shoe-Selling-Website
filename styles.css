@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/* Promo bar */
+.promo-bar {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.promo-bar span {
+  text-decoration: underline;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: white;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.search {
+  width: 40%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.icons span {
+  margin-left: 15px;
+  font-size: 20px;
+}
+
+/* Nav */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: #eee;
+}
+
+.nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: black;
+}
+.imgbanner{
+    width: 100%;
+    height: auto;
+}
+.imgbanner img{
+    width: 100%;
+    height: auto;
+    align-self: center;
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  justify-content: space-around;
+  background: #e8b4b4;
+  padding: 10px;
+  height: auto;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.card {
+  text-align: center;
+    height: auto;
+    width: auto;
+    margin-right: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+  object-fit: cover;
+}
+
+.card p {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size:30px;
+  
+}
+
+.card p a{
+    color: black;
+    text-decoration: none;
+}
+
+/* Promo Banner */
+.promo-banner {
+  background: #dcdcdc;
+  padding: 40px;
+  margin: 20px;
+}
+
+.promo-content h2 {
+  font-size: 28px;
+}
+
+.promo-content button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: gold;
+  border: none;
+}
+
+/* Footer */
+.footer {
+  background: #ddd;
+  display: flex;
+  
+}
+
+.footer-col {
+  flex: 1;
+  padding: 10px 0px 20px 10px;
+  border-right: 1px solid #bbb;
+  width: 30%;
+   border-style: solid;
+    border-color: #5f5d5d;
+    border-width: 3px;
+}
+
+.footer-col p {
+    padding-top: 10px;
+    font-size: 20px;
+    
+}
+
+.footer-col a{
+    color: black;
+    text-decoration: none;
+   
+}
+
+.footer-col_signup {
+  background: #ff4d4d;
+  color: white;
+  width: 80%;
+  padding: 10px 0px 0px 20px;
+  border-style: solid;
+    border-color: #5f5d5d;
+    border-width: 3px;
+}
+
+.footer-col_signup input {
+  width: 40%;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+.footer-col_signup button {
+  padding: 10px;
+  width: 20%;
+  background: black;
+  color: white;
+  border: none;
+
+}
+
+.footer-col_signup button:hover{
+    cursor: pointer;
+}
+
+.slide img{
+    height: 500px;
+    width: 1000px;
+    float: left;
+}
+
+.promo-slider {
+    width: 1000px;
+    height: 500px;
+    margin: 0 auto 10px;
+    overflow: hidden;
+}
+
+.slider-wraper{
+    animation: slide 10s ease infinite;
+    width: calc(1000px * 3);
+}
+
+@keyframes slide
+{
+    20%
+    {
+        margin-left: 0px;
+    }
+
+    40%
+    {
+        margin-left: calc(-1000px * 1);
+    }
+    
+    60%
+    {
+        margin-left: calc(-1000px * 2);
+    }
+}
